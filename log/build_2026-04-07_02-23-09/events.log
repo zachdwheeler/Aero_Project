@@ -1,0 +1,359 @@
+[0.000000] (-) TimerEvent: {}
+[0.000640] (aero_pkg) JobQueued: {'identifier': 'aero_pkg', 'dependencies': OrderedDict()}
+[0.000707] (aero_pkg) JobStarted: {'identifier': 'aero_pkg'}
+[0.100017] (-) TimerEvent: {}
+[0.200290] (-) TimerEvent: {}
+[0.300525] (-) TimerEvent: {}
+[0.400959] (-) TimerEvent: {}
+[0.501376] (-) TimerEvent: {}
+[0.602068] (-) TimerEvent: {}
+[0.702816] (-) TimerEvent: {}
+[0.803672] (-) TimerEvent: {}
+[0.904430] (-) TimerEvent: {}
+[1.004992] (-) TimerEvent: {}
+[1.105759] (-) TimerEvent: {}
+[1.206618] (-) TimerEvent: {}
+[1.307295] (-) TimerEvent: {}
+[1.408135] (-) TimerEvent: {}
+[1.508890] (-) TimerEvent: {}
+[1.609738] (-) TimerEvent: {}
+[1.710286] (-) TimerEvent: {}
+[1.810994] (-) TimerEvent: {}
+[1.911651] (-) TimerEvent: {}
+[2.012046] (-) TimerEvent: {}
+[2.112419] (-) TimerEvent: {}
+[2.213062] (-) TimerEvent: {}
+[2.313740] (-) TimerEvent: {}
+[2.414353] (-) TimerEvent: {}
+[2.515046] (-) TimerEvent: {}
+[2.615625] (-) TimerEvent: {}
+[2.716174] (-) TimerEvent: {}
+[2.816596] (-) TimerEvent: {}
+[2.917201] (-) TimerEvent: {}
+[3.017899] (-) TimerEvent: {}
+[3.118550] (-) TimerEvent: {}
+[3.219075] (-) TimerEvent: {}
+[3.319354] (-) TimerEvent: {}
+[3.419706] (-) TimerEvent: {}
+[3.520108] (-) TimerEvent: {}
+[3.620383] (-) TimerEvent: {}
+[3.720729] (-) TimerEvent: {}
+[3.821091] (-) TimerEvent: {}
+[3.921531] (-) TimerEvent: {}
+[4.021823] (-) TimerEvent: {}
+[4.122118] (-) TimerEvent: {}
+[4.222536] (-) TimerEvent: {}
+[4.322946] (-) TimerEvent: {}
+[4.423298] (-) TimerEvent: {}
+[4.523891] (-) TimerEvent: {}
+[4.624416] (-) TimerEvent: {}
+[4.724866] (-) TimerEvent: {}
+[4.825161] (-) TimerEvent: {}
+[4.925839] (-) TimerEvent: {}
+[5.026349] (-) TimerEvent: {}
+[5.127038] (-) TimerEvent: {}
+[5.227614] (-) TimerEvent: {}
+[5.328026] (-) TimerEvent: {}
+[5.428718] (-) TimerEvent: {}
+[5.529348] (-) TimerEvent: {}
+[5.630060] (-) TimerEvent: {}
+[5.730540] (-) TimerEvent: {}
+[5.831140] (-) TimerEvent: {}
+[5.931580] (-) TimerEvent: {}
+[6.031924] (-) TimerEvent: {}
+[6.132209] (-) TimerEvent: {}
+[6.232536] (-) TimerEvent: {}
+[6.332851] (-) TimerEvent: {}
+[6.433090] (-) TimerEvent: {}
+[6.533482] (-) TimerEvent: {}
+[6.633840] (-) TimerEvent: {}
+[6.734121] (-) TimerEvent: {}
+[6.834404] (-) TimerEvent: {}
+[6.934706] (-) TimerEvent: {}
+[7.035050] (-) TimerEvent: {}
+[7.135381] (-) TimerEvent: {}
+[7.235631] (-) TimerEvent: {}
+[7.336079] (-) TimerEvent: {}
+[7.436600] (-) TimerEvent: {}
+[7.537163] (-) TimerEvent: {}
+[7.637714] (-) TimerEvent: {}
+[7.738632] (-) TimerEvent: {}
+[7.839217] (-) TimerEvent: {}
+[7.939766] (-) TimerEvent: {}
+[8.040335] (-) TimerEvent: {}
+[8.140841] (-) TimerEvent: {}
+[8.241399] (-) TimerEvent: {}
+[8.341758] (-) TimerEvent: {}
+[8.442236] (-) TimerEvent: {}
+[8.542851] (-) TimerEvent: {}
+[8.643348] (-) TimerEvent: {}
+[8.743819] (-) TimerEvent: {}
+[8.844208] (-) TimerEvent: {}
+[8.944589] (-) TimerEvent: {}
+[9.045071] (-) TimerEvent: {}
+[9.145464] (-) TimerEvent: {}
+[9.245921] (-) TimerEvent: {}
+[9.346274] (-) TimerEvent: {}
+[9.446610] (-) TimerEvent: {}
+[9.547056] (-) TimerEvent: {}
+[9.647387] (-) TimerEvent: {}
+[9.747794] (-) TimerEvent: {}
+[9.848132] (-) TimerEvent: {}
+[9.948486] (-) TimerEvent: {}
+[10.048939] (-) TimerEvent: {}
+[10.149294] (-) TimerEvent: {}
+[10.249719] (-) TimerEvent: {}
+[10.350097] (-) TimerEvent: {}
+[10.450584] (-) TimerEvent: {}
+[10.550933] (-) TimerEvent: {}
+[10.651304] (-) TimerEvent: {}
+[10.751817] (-) TimerEvent: {}
+[10.852193] (-) TimerEvent: {}
+[10.952537] (-) TimerEvent: {}
+[11.052938] (-) TimerEvent: {}
+[11.153287] (-) TimerEvent: {}
+[11.253752] (-) TimerEvent: {}
+[11.354107] (-) TimerEvent: {}
+[11.454467] (-) TimerEvent: {}
+[11.554864] (-) TimerEvent: {}
+[11.655260] (-) TimerEvent: {}
+[11.755772] (-) TimerEvent: {}
+[11.856291] (-) TimerEvent: {}
+[11.956862] (-) TimerEvent: {}
+[12.057270] (-) TimerEvent: {}
+[12.157769] (-) TimerEvent: {}
+[12.258135] (-) TimerEvent: {}
+[12.358510] (-) TimerEvent: {}
+[12.458885] (-) TimerEvent: {}
+[12.559316] (-) TimerEvent: {}
+[12.659712] (-) TimerEvent: {}
+[12.760103] (-) TimerEvent: {}
+[12.860638] (-) TimerEvent: {}
+[12.961101] (-) TimerEvent: {}
+[13.061527] (-) TimerEvent: {}
+[13.161944] (-) TimerEvent: {}
+[13.262289] (-) TimerEvent: {}
+[13.362731] (-) TimerEvent: {}
+[13.463177] (-) TimerEvent: {}
+[13.563533] (-) TimerEvent: {}
+[13.663879] (-) TimerEvent: {}
+[13.764206] (-) TimerEvent: {}
+[13.864519] (-) TimerEvent: {}
+[13.964822] (-) TimerEvent: {}
+[14.065147] (-) TimerEvent: {}
+[14.165478] (-) TimerEvent: {}
+[14.265919] (-) TimerEvent: {}
+[14.366301] (-) TimerEvent: {}
+[14.466851] (-) TimerEvent: {}
+[14.567198] (-) TimerEvent: {}
+[14.667571] (-) TimerEvent: {}
+[14.768122] (-) TimerEvent: {}
+[14.868514] (-) TimerEvent: {}
+[14.969100] (-) TimerEvent: {}
+[15.069707] (-) TimerEvent: {}
+[15.170225] (-) TimerEvent: {}
+[15.270671] (-) TimerEvent: {}
+[15.371152] (-) TimerEvent: {}
+[15.471703] (-) TimerEvent: {}
+[15.572058] (-) TimerEvent: {}
+[15.672534] (-) TimerEvent: {}
+[15.773022] (-) TimerEvent: {}
+[15.873388] (-) TimerEvent: {}
+[15.973960] (-) TimerEvent: {}
+[16.074345] (-) TimerEvent: {}
+[16.174774] (-) TimerEvent: {}
+[16.275281] (-) TimerEvent: {}
+[16.375891] (-) TimerEvent: {}
+[16.476378] (-) TimerEvent: {}
+[16.577247] (-) TimerEvent: {}
+[16.677776] (-) TimerEvent: {}
+[16.778210] (-) TimerEvent: {}
+[16.878607] (-) TimerEvent: {}
+[16.979101] (-) TimerEvent: {}
+[17.079474] (-) TimerEvent: {}
+[17.179991] (-) TimerEvent: {}
+[17.280393] (-) TimerEvent: {}
+[17.380867] (-) TimerEvent: {}
+[17.481380] (-) TimerEvent: {}
+[17.581934] (-) TimerEvent: {}
+[17.682376] (-) TimerEvent: {}
+[17.782885] (-) TimerEvent: {}
+[17.883596] (-) TimerEvent: {}
+[17.984226] (-) TimerEvent: {}
+[18.084688] (-) TimerEvent: {}
+[18.185190] (-) TimerEvent: {}
+[18.285648] (-) TimerEvent: {}
+[18.386458] (-) TimerEvent: {}
+[18.487050] (-) TimerEvent: {}
+[18.587533] (-) TimerEvent: {}
+[18.688003] (-) TimerEvent: {}
+[18.788464] (-) TimerEvent: {}
+[18.889016] (-) TimerEvent: {}
+[18.989539] (-) TimerEvent: {}
+[19.089966] (-) TimerEvent: {}
+[19.190712] (-) TimerEvent: {}
+[19.291236] (-) TimerEvent: {}
+[19.391988] (-) TimerEvent: {}
+[19.492629] (-) TimerEvent: {}
+[19.593060] (-) TimerEvent: {}
+[19.693568] (-) TimerEvent: {}
+[19.794186] (-) TimerEvent: {}
+[19.894702] (-) TimerEvent: {}
+[19.995169] (-) TimerEvent: {}
+[20.095564] (-) TimerEvent: {}
+[20.196063] (-) TimerEvent: {}
+[20.296584] (-) TimerEvent: {}
+[20.397042] (-) TimerEvent: {}
+[20.497402] (-) TimerEvent: {}
+[20.597922] (-) TimerEvent: {}
+[20.698489] (-) TimerEvent: {}
+[20.799000] (-) TimerEvent: {}
+[20.899556] (-) TimerEvent: {}
+[21.000250] (-) TimerEvent: {}
+[21.100734] (-) TimerEvent: {}
+[21.201546] (-) TimerEvent: {}
+[21.302151] (-) TimerEvent: {}
+[21.402708] (-) TimerEvent: {}
+[21.503218] (-) TimerEvent: {}
+[21.603653] (-) TimerEvent: {}
+[21.704189] (-) TimerEvent: {}
+[21.804617] (-) TimerEvent: {}
+[21.905027] (-) TimerEvent: {}
+[22.005343] (-) TimerEvent: {}
+[22.105727] (-) TimerEvent: {}
+[22.206121] (-) TimerEvent: {}
+[22.306816] (-) TimerEvent: {}
+[22.407246] (-) TimerEvent: {}
+[22.507770] (-) TimerEvent: {}
+[22.608185] (-) TimerEvent: {}
+[22.708873] (-) TimerEvent: {}
+[22.809425] (-) TimerEvent: {}
+[22.909913] (-) TimerEvent: {}
+[23.010219] (-) TimerEvent: {}
+[23.110639] (-) TimerEvent: {}
+[23.211102] (-) TimerEvent: {}
+[23.311649] (-) TimerEvent: {}
+[23.412135] (-) TimerEvent: {}
+[23.512666] (-) TimerEvent: {}
+[23.613110] (-) TimerEvent: {}
+[23.713514] (-) TimerEvent: {}
+[23.813985] (-) TimerEvent: {}
+[23.914332] (-) TimerEvent: {}
+[24.014742] (-) TimerEvent: {}
+[24.115257] (-) TimerEvent: {}
+[24.215854] (-) TimerEvent: {}
+[24.316226] (-) TimerEvent: {}
+[24.416955] (-) TimerEvent: {}
+[24.517467] (-) TimerEvent: {}
+[24.617953] (-) TimerEvent: {}
+[24.718300] (-) TimerEvent: {}
+[24.818935] (-) TimerEvent: {}
+[24.919422] (-) TimerEvent: {}
+[25.019969] (-) TimerEvent: {}
+[25.120324] (-) TimerEvent: {}
+[25.220869] (-) TimerEvent: {}
+[25.321389] (-) TimerEvent: {}
+[25.421796] (-) TimerEvent: {}
+[25.522168] (-) TimerEvent: {}
+[25.622695] (-) TimerEvent: {}
+[25.723382] (-) TimerEvent: {}
+[25.823831] (-) TimerEvent: {}
+[25.924244] (-) TimerEvent: {}
+[26.024704] (-) TimerEvent: {}
+[26.124987] (-) TimerEvent: {}
+[26.225347] (-) TimerEvent: {}
+[26.325816] (-) TimerEvent: {}
+[26.426290] (-) TimerEvent: {}
+[26.526786] (-) TimerEvent: {}
+[26.627196] (-) TimerEvent: {}
+[26.727541] (-) TimerEvent: {}
+[26.827955] (-) TimerEvent: {}
+[26.928350] (-) TimerEvent: {}
+[27.028790] (-) TimerEvent: {}
+[27.129210] (-) TimerEvent: {}
+[27.229732] (-) TimerEvent: {}
+[27.330054] (-) TimerEvent: {}
+[27.430526] (-) TimerEvent: {}
+[27.530967] (-) TimerEvent: {}
+[27.631379] (-) TimerEvent: {}
+[27.731796] (-) TimerEvent: {}
+[27.832163] (-) TimerEvent: {}
+[27.932470] (-) TimerEvent: {}
+[28.032849] (-) TimerEvent: {}
+[28.133234] (-) TimerEvent: {}
+[28.233574] (-) TimerEvent: {}
+[28.334088] (-) TimerEvent: {}
+[28.434445] (-) TimerEvent: {}
+[28.535003] (-) TimerEvent: {}
+[28.635514] (-) TimerEvent: {}
+[28.736006] (-) TimerEvent: {}
+[28.836438] (-) TimerEvent: {}
+[28.936789] (-) TimerEvent: {}
+[29.037162] (-) TimerEvent: {}
+[29.137977] (-) TimerEvent: {}
+[29.238595] (-) TimerEvent: {}
+[29.339032] (-) TimerEvent: {}
+[29.439355] (-) TimerEvent: {}
+[29.539823] (-) TimerEvent: {}
+[29.640283] (-) TimerEvent: {}
+[29.740803] (-) TimerEvent: {}
+[29.841333] (-) TimerEvent: {}
+[29.941763] (-) TimerEvent: {}
+[30.042413] (-) TimerEvent: {}
+[30.142934] (-) TimerEvent: {}
+[30.243426] (-) TimerEvent: {}
+[30.294447] (aero_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/aero_pkg', 'build', '--build-base', '/workspace/Code/Aero_Projects/build/aero_pkg/build', 'install', '--record', '/workspace/Code/Aero_Projects/build/aero_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/workspace/Code/Aero_Projects/src/aero_pkg', 'env': {'HOSTNAME': 'pop-os', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/root', 'OLDPWD': '/workspace/Code', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'DEBIAN_FRONTEND': 'noninteractive', 'PWD': '/workspace/Code/Aero_Projects/build/aero_pkg', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/Code/Aero_Projects/build/aero_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[30.343582] (-) TimerEvent: {}
+[30.391723] (aero_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[30.392205] (aero_pkg) StdoutLine: {'line': b'creating ../../build/aero_pkg/aero_pkg.egg-info\n'}
+[30.392377] (aero_pkg) StdoutLine: {'line': b'writing ../../build/aero_pkg/aero_pkg.egg-info/PKG-INFO\n'}
+[30.392446] (aero_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/aero_pkg/aero_pkg.egg-info/dependency_links.txt\n'}
+[30.392507] (aero_pkg) StdoutLine: {'line': b'writing entry points to ../../build/aero_pkg/aero_pkg.egg-info/entry_points.txt\n'}
+[30.392559] (aero_pkg) StdoutLine: {'line': b'writing requirements to ../../build/aero_pkg/aero_pkg.egg-info/requires.txt\n'}
+[30.392680] (aero_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/aero_pkg/aero_pkg.egg-info/top_level.txt\n'}
+[30.392735] (aero_pkg) StdoutLine: {'line': b"writing manifest file '../../build/aero_pkg/aero_pkg.egg-info/SOURCES.txt'\n"}
+[30.392787] (aero_pkg) StdoutLine: {'line': b"reading manifest file '../../build/aero_pkg/aero_pkg.egg-info/SOURCES.txt'\n"}
+[30.392838] (aero_pkg) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[30.393130] (aero_pkg) StdoutLine: {'line': b"writing manifest file '../../build/aero_pkg/aero_pkg.egg-info/SOURCES.txt'\n"}
+[30.393305] (aero_pkg) StdoutLine: {'line': b'running build\n'}
+[30.393382] (aero_pkg) StdoutLine: {'line': b'running build_py\n'}
+[30.393739] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/build/aero_pkg/build\n'}
+[30.393877] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/build/aero_pkg/build/lib\n'}
+[30.393950] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394010] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/pathplanner_node.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394105] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/__init__.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394167] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/deblur_node.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394219] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/flight_controller.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394285] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/detection_node.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394339] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/stiching_node.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394394] (aero_pkg) StdoutLine: {'line': b'copying aero_pkg/camera_driver.py -> /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg\n'}
+[30.394449] (aero_pkg) StdoutLine: {'line': b'running install\n'}
+[30.394544] (aero_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[30.394608] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.394681] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/pathplanner_node.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.394746] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/__init__.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.394828] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/deblur_node.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.394879] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/flight_controller.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.394950] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/detection_node.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.395047] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/stiching_node.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.395105] (aero_pkg) StdoutLine: {'line': b'copying /workspace/Code/Aero_Projects/build/aero_pkg/build/lib/aero_pkg/camera_driver.py -> /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg\n'}
+[30.395162] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/pathplanner_node.py to pathplanner_node.cpython-310.pyc\n'}
+[30.395239] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/__init__.py to __init__.cpython-310.pyc\n'}
+[30.395291] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/deblur_node.py to deblur_node.cpython-310.pyc\n'}
+[30.395342] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/flight_controller.py to flight_controller.cpython-310.pyc\n'}
+[30.395393] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/detection_node.py to detection_node.cpython-310.pyc\n'}
+[30.395442] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/stiching_node.py to stiching_node.cpython-310.pyc\n'}
+[30.395492] (aero_pkg) StdoutLine: {'line': b'byte-compiling /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg/camera_driver.py to camera_driver.cpython-310.pyc\n'}
+[30.395539] (aero_pkg) StdoutLine: {'line': b'running install_data\n'}
+[30.395588] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/install/aero_pkg/share/ament_index\n'}
+[30.395646] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/install/aero_pkg/share/ament_index/resource_index\n'}
+[30.395696] (aero_pkg) StdoutLine: {'line': b'creating /workspace/Code/Aero_Projects/install/aero_pkg/share/ament_index/resource_index/packages\n'}
+[30.395746] (aero_pkg) StdoutLine: {'line': b'copying resource/aero_pkg -> /workspace/Code/Aero_Projects/install/aero_pkg/share/ament_index/resource_index/packages\n'}
+[30.395796] (aero_pkg) StdoutLine: {'line': b'copying package.xml -> /workspace/Code/Aero_Projects/install/aero_pkg/share/aero_pkg\n'}
+[30.395845] (aero_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[30.395924] (aero_pkg) StdoutLine: {'line': b'Copying ../../build/aero_pkg/aero_pkg.egg-info to /workspace/Code/Aero_Projects/install/aero_pkg/lib/python3.10/site-packages/aero_pkg-0.0.0-py3.10.egg-info\n'}
+[30.396227] (aero_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[30.405642] (aero_pkg) StdoutLine: {'line': b"writing list of installed files to '/workspace/Code/Aero_Projects/build/aero_pkg/install.log'\n"}
+[30.416052] (aero_pkg) CommandEnded: {'returncode': 0}
+[30.425635] (aero_pkg) JobEnded: {'identifier': 'aero_pkg', 'rc': 0}
+[30.426191] (-) EventReactorShutdown: {}

@@ -1,0 +1,8 @@
+[console_scripts]
+camera_driver = aero_pkg.camera_driver:main
+deblur_node = aero_pkg.deblur_node:main
+detection_node = aero_pkg.detection_node:main
+flight_controller = aero_pkg.flight_controller:main
+pathplanner_node = aero_pkg.pathplanner_node:main
+stiching_node = aero_pkg.stiching_node:main
+

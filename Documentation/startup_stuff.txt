@@ -1,0 +1,26 @@
+to start the thing:
+
+docker start -ai ros2-humble-dev
+
+to open a new john:
+
+docker exec -it ros2-humble-dev bash
+
+to check status of dockers:
+
+docker ps
+
+building the docker (dont do this unless you have to restart it):
+
+docker build -t ros2-humble-dev .
+
+docker run -it --rm \
+  --name ros2-humble-dev \
+  --network host \
+  -v $(pwd):/workspace \
+  ros2-humble-dev
+
+source /opt/ros/humble/setup.bash
+cd /workspace
+colcon build
+
